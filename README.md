@@ -1,5 +1,5 @@
 # Hi there, I'm Aditya Kumar! 👋
-**Computer Science Student | Frontend Developer | C++ & Python Enthusiast**
+**CSE Student | Frontend Developer | C++ & Python Enthusiast**
 
 <p align="left">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&width=435&lines=Building+responsive+web+apps;Mastering+C%2B%2B+and+OOPS;Learning+AI+%2F+ML+and+Backend;Content+Creator+at+MrAdiPlayz" alt="Typing SVG" />
@@ -8,10 +8,17 @@
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently a **CSE Student** focused on building clean, interactive frontends.
-- 🌱 I’m currently diving deep into **Backend Development** and **AI/ML**.
-- 💻 I have a strong command over **C++ (OOPS)** and **Python**.
-- 🎬 In my free time, I create content for my YouTube channel, **MrAdiPlayz**.
+- 🔭 I’m currently a **Computer Science and Engineering (CSE)** student.
+- 🌱 I’m currently learning **AI/ML** and **Backend Development**.
+- 💻 My expertise includes **C++**, **Python**, and **OOPS**.
+- 🎥 I run a YouTube channel called **MrAdiPlayz**.
+
+---
+
+### 🏆 GitHub Trophies
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=helo-aditya&theme=dracula" alt="helo-aditya" /></a>
+</p>
 
 ---
 
@@ -26,31 +33,18 @@
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-**Currently Learning** ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-
 ---
 
-### 📊 My GitHub Stats (Real-time)
+### 📊 GitHub Statistics
+*If these don't load immediately, please refresh the page in a few moments.*
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=helo-aditya&show_icons=true&theme=tokyonight&count_private=true" alt="Aditya's GitHub Stats" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=helo-aditya&show_icons=true&theme=radical&count_private=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=helo-aditya&layout=compact&theme=radical&hide=html,css" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=helo-aditya&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=helo-aditya&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
----
-
-### 📈 Activity Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=helo-aditya&theme=tokyonight" width="100%" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=helo-aditya&theme=radical" />
 </p>
 
 ---
@@ -62,4 +56,4 @@
 </p>
 
 ---
-*Last updated: Jan 2026 | Built by Aditya*
+*Last updated: Jan 2026 | Built by Aditya Kumar*
